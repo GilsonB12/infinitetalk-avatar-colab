@@ -1,0 +1,14 @@
+ref.mp4
+voz.wav
+input.json
+/resultado.mp4
+/in/
+/weights/
+/InfiniteTalk/
+/audio/
+/.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.env.*
+*.log
